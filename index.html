@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f6ed" />
+    <title>与祖国共奋进，与同学共成长｜中山大学学生会、研究生会大事记</title>
+    <meta
+      name="description"
+      content="从国立广东大学学生会组织随军北伐宣传队，到中大学生会、研究生会在三校区五校园服务同学。110则故事，56幅影像，追寻中大学生组织的百年足迹。非官方整理。"
+    />
+    <meta property="og:title" content="与祖国共奋进，与同学共成长｜中山大学学生会、研究生会大事记" />
+    <meta property="og:description" content="从1926年的十名宣传队员，到今天三校区五校园的学生代表，一起回望中大学生组织的百年足迹。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="https://oyyp.nexa-lang.com/sysu-student-history/share.jpg?v=3" />
+    <meta property="og:url" content="https://oyyp.nexa-lang.com/sysu-student-history/" />
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="style.css?v=3" />
+    <script defer src="chronicle.js?v=3"></script>
+    <script defer src="site.js?v=3"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳至正文</a>
+    <header id="mast">
+      <div class="bar">
+        <a href="#top" class="brand" aria-label="中大学研会大事记首页"
+          ><img src="mark.svg" width="43" height="38" alt="" /><span
+            >中大学研会<span class="muted">大事记</span></span
+          ></a
+        >
+        <nav aria-label="站点栏目">
+          <a href="#timeline" data-page="story">时间长卷</a><a href="#photos" data-page="photos">影像册</a
+          ><a href="#terms" data-page="terms">历届对照</a><a href="#notes" data-page="notes">史料与编记</a>
+        </nav>
+        <div class="tools">
+          <button id="search" aria-label="搜索全站">
+            <svg viewBox="0 0 24 24">
+              <circle cx="10" cy="10" r="7.5" />
+              <path d="m16 16 5.5 5.5" /></svg
+            ><span>搜索</span>
+          </button>
+          <button id="menu" aria-label="展开目录">
+            <svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h14" /></svg>
+          </button>
+        </div>
+      </div>
+      <div id="progress"></div>
+    </header>
+    <main id="main">
+      <div id="story">
+        <section class="hero" aria-labelledby="heading">
+          <div class="art">
+            <img
+              src="swasey.webp"
+              srcset="swasey-small.webp 1130w, swasey.webp 1942w"
+              sizes="(max-width:760px) 154vw,100vw"
+              fetchpriority="high"
+              width="1942"
+              height="809"
+              alt="木棉花下的怀士堂与校园小径，当代AI创作插画"
+            />
+          </div>
+          <div class="headline">
+            <div class="dates"><i></i> 1902 <b></b> 2026</div>
+            <h1 id="heading"><span>与祖国共奋进</span><span>与同学共成长</span></h1>
+            <p>中山大学学生会、研究生会大事记</p>
+            <a href="#timeline" class="start"
+              >展开长卷 <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></svg
+            ></a>
+          </div>
+          <div class="artcredit">怀士堂 · 当代插画</div>
+        </section>
+        <section class="introduction">
+          <div class="lead">
+            <span class="seal">卷首</span>
+            <p>
+              <a href="#event-12">1926年</a>，国立广东大学学生会组织随军北伐宣传队，十名同学自愿报名。<br />
+              <a href="#event-102">2026年</a>，104名常任代表联系院系，两会的服务驻点覆盖三校区五校园。
+            </p>
+            <strong>相隔一百年，中大青年怎样回应时代和同学的需要？</strong>
+          </div>
+          <div class="stats">
+            <span><b>9</b>篇章</span><span><b>110</b>故事</span><span><b>56</b>影像</span>
+          </div>
+        </section>
+        <div class="sectionNav" id="timeline">
+          <div class="tray">
+            <button id="contents">
+              <svg viewBox="0 0 24 24"><path d="M2 5h2m0 7H2m2 7H2M8 5h14M8 12h14M8 19h14" /></svg>目录
+            </button>
+            <div class="eras" id="eras"></div>
+            <button id="pick" aria-label="按组织筛选">
+              <svg viewBox="0 0 24 24">
+                <path d="M2 6h7m4 0h9M2 18h13m4 0h3" />
+                <circle cx="11" cy="6" r="2.2" />
+                <circle cx="17" cy="18" r="2.2" /></svg
+              ><span>全部</span>
+            </button>
+          </div>
+        </div>
+        <div id="selection" hidden></div>
+        <div id="flow"></div>
+        <div class="closing">
+          <img src="mark.svg" width="65" alt="" />
+          <h2>下一页，我们一起写</h2>
+          <p>从同学中来，到同学中去。<br />把青春写在祖国需要的地方。</p>
+          <div><a href="#photos">翻阅影像册 ↗</a><a href="#notes">查阅史料 ↗</a></div>
+        </div>
+      </div>
+      <section id="extra" hidden></section>
+      <noscript
+        ><p>请启用 JavaScript 阅读交互长卷，或打开<a href="reading.html">图文静读版</a>。</p></noscript
+      >
+    </main>
+    <footer>
+      <div>
+        <span>中山大学学生会、研究生会及相关学生组织历史图志</span>
+        <small>个人整理 · 非官方发布　｜　资料截至 2026 年 12 月</small>
+      </div>
+      <a href="#notes">编记与图源</a><a href="reading.html">静读版</a><a href="#top">回到卷首 ↑</a>
+    </footer>
+    <button id="up" hidden aria-label="返回当前页面顶部">
+      <svg viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7" /></svg>
+    </button>
+    <dialog id="panel" aria-labelledby="panelTitle">
+      <div class="panel-head">
+        <h2 id="panelTitle"></h2>
+        <button class="close" aria-label="关闭">×</button>
+      </div>
+      <div id="panelBody"></div>
+    </dialog>
+    <dialog id="lightbox" aria-label="浏览史料照片">
+      <button class="close" aria-label="关闭图片">×</button>
+      <div id="picture"></div>
+      <div class="photobar">
+        <button id="prev" aria-label="上一张">←</button><span id="pictureNo"></span
+        ><button id="next" aria-label="下一张">→</button>
+      </div>
+    </dialog>
+  </body>
+</html>
